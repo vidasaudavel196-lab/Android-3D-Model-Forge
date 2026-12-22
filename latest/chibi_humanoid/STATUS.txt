@@ -1,1 +1,1 @@
-run=1 type=chibi_humanoid status=success sha=b8361a21d18b5e81ff13f9f41c11a4dcd0d7642a
+run=2 type=chibi_humanoid status=cancelled sha=b8361a21d18b5e81ff13f9f41c11a4dcd0d7642a
